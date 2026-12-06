@@ -34,10 +34,6 @@ eval "$(direnv hook zsh)"
 # pipx
 export PATH="$HOME/.local/bin:$PATH"
 
-# Go
-export GOPATH="$HOME/Work/go"
-export PATH="$GOPATH/bin:$PATH"
-
 # Rust
 source "$HOME/.cargo/env"
 
